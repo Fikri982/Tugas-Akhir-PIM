@@ -1,0 +1,28 @@
+# Folder referensi & materi kuliah (PDF statis berukuran besar)
+referensi/
+materi/
+
+# File sementara hasil kompilasi LaTeX / Biber / Latexmk
+*.aux
+*.bbl
+*.bbl-SAVE-ERROR
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+*.bak
+*~
