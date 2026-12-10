@@ -723,19 +723,15 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
     \tableofcontents
 }
 \newcommand{\DaftarGambar}{%
-    \ifnum\value{figure}>0
-        \cleardoublepage
-        \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}%
-        \listoffigures
-    \fi
+    \cleardoublepage
+    \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}%
+    \listoffigures
 }
 
 \newcommand{\DaftarTabel}{%
-    \ifnum\value{table}>0
-        \cleardoublepage
-        \addcontentsline{toc}{chapter}{DAFTAR TABEL}%
-        \listoftables
-    \fi
+    \cleardoublepage
+    \addcontentsline{toc}{chapter}{DAFTAR TABEL}%
+    \listoftables
 }
 
 \newcommand\Lampiran[1]{%

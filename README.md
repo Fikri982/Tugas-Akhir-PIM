@@ -24,10 +24,10 @@ Pengujian dilakukan pada instans standar *Mona Lisa* dan *Van Gogh* dari reposit
 - [x] Daftar Pustaka — 11 referensi terverifikasi dengan DOI (`file/daftarPustaka.bib`)
 - [x] Bab 1 — Pendahuluan (`Inti/bab 1.tex`)
 - [x] Bab 2 — Tinjauan Pustaka (`Inti/bab 2.tex`)
-- [ ] Bab 3 — Metodologi & Jadwal Penelitian (`Inti/bab 3.tex`)
-- [ ] Abstrak & Kata Kunci (`Inti/abstrak.tex`)
-- [ ] Daftar Simbol (`Inti/daftar simbol.tex`)
-- [ ] Aktivasi seluruh bab & kompilasi final `Proposal TA.pdf`
+- [x] Bab 3 — Metodologi & Jadwal Penelitian (`Inti/bab 3.tex`)
+- [x] Abstrak & Kata Kunci (`Inti/abstrak.tex`)
+- [x] Daftar Simbol (`Inti/daftar simbol.tex`)
+- [ ] Kompilasi final & pengecekan hasil `Proposal TA.pdf`
 
 ---
 

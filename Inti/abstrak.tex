@@ -1,16 +1,4 @@
-Aljabar max-plus, yang dinotasikan dengan $(\mathbb{R}_{\max}, \oplus, \otimes)$ dengan $a \oplus b = \max\{a,b\}$ dan $a \otimes b = a + b$, merupakan salah satu struktur aljabar idempoten yang banyak digunakan dalam pemodelan sistem diskrit serta mulai
-dikaji dalam pengembangan skema kriptografi non-konvensional. Dalam konteks ini,
-keberadaan pasangan matriks $A,B \in \mathbb{R}_{\max}^{n \times n}$ yang memenuhi
-$A \otimes B = B \otimes A$ menjadi aspek penting. Salah satu kelas matriks yang
-menarik untuk dikaji adalah matriks \textit{Latin square}, karena memiliki struktur
-kombinatorial yang teratur dan keterkaitan erat dengan teori permutasi.
+\textit{Traveling Salesman Problem Art} (\textit{TSP Art}) merupakan metode rekonstruksi citra menjadi gambar garis tunggal kontinu (\textit{single-line drawing}) melalui penentuan tur terpendek yang menghubungkan ribuan hingga ratusan ribu titik koordinat. Skala titik yang sangat besar menimbulkan ledakan kombinatorik apabila diselesaikan secara eksak, sehingga pendekatan dekomposisi berbasis klaster, yaitu \textit{Clustered Traveling Salesman Problem} (CTSP), digunakan untuk menekan kompleksitas komputasi. Namun, kajian terdahulu pada \textit{TSP Art} umumnya baru menguji konfigurasi tunggal berupa \textit{K-Means} dengan metrik jarak \textit{Euclidean}, padahal sebaran titik koordinat pada citra bersifat heterogen dan berpotensi memuat pencilan lokal yang memengaruhi pembentukan klaster.
 
-Penelitian ini bertujuan untuk mengkaji sifat kekomutatifan matriks Latin square pada
-aljabar max-plus, khususnya kondisi yang menyebabkan dua matriks $A,B \in L_S(n)$
-bersifat komutatif melalui representasi kombinasi matriks permutasi $\{P_{\sigma}\}_{\sigma
-  \in S_n}$. Dengan memanfaatkan konsep matriks sirkulan dan karakteristik pola diagonal,
-penelitian ini diharapkan menghasilkan kriteria komutatif yang jelas serta prosedur
-konstruktif untuk membangun pasangan Latin square komutatif. Hasil kajian ini
-diharapkan berkontribusi pada pengembangan teori Latin square dalam aljabar tropikal
-dan menjadi landasan bagi skema kriptografi berbasis aljabar max-plus.
-\katakunci{Aljabar Max-Plus, Latin Square, Matriks Komutatif, Matriks Sirkulan, Permutasi, Semiring Tropikal}
+Penelitian ini bertujuan membandingkan pengaruh kombinasi metode klasterisasi (\textit{K-Means} dan \textit{Fuzzy C-Means}) serta metrik jarak (\textit{Euclidean} dan \textit{Manhattan}) terhadap panjang tur minimum dan efisiensi waktu komputasi pada \textit{Clustered TSP Art}. Pengujian dirancang dalam skema matriks $2 \times 2$ pada instans standar \textit{Mona Lisa} ($100{.}000$ titik) dan \textit{Van Gogh} ($120{.}000$ titik) dari repositori \textit{Art TSPs} University of Waterloo. Pada metode \textit{Fuzzy C-Means} digunakan parameter pembobot $w = 2$ dan aturan defuzzifikasi keanggotaan maksimum (\textit{hardening}), sedangkan tahapan penentuan jumlah klaster (\textit{Elbow}), pembentukan subrute lokal (\textit{Nearest Neighbor}), optimasi lokal (\textit{2-opt}), penyambungan antarklaster (\textit{Kruskal}), serta evaluasi panjang tur akhir berbasis jarak \textit{Euclidean} diterapkan secara seragam. Hasil penelitian diharapkan memberikan perbandingan empiris sekaligus panduan pemilihan kombinasi metode klasterisasi dan metrik jarak yang optimal untuk rekonstruksi garis tunggal kontinu, termasuk penerapannya pada mesin bordir digital dan pengukiran laser.
+\katakunci{Clustered TSP, Fuzzy C-Means, Jarak Euclidean, Jarak Manhattan, K-Means, TSP Art}
