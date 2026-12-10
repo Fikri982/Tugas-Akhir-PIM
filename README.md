@@ -13,9 +13,9 @@
 ---
 
 ## Ringkasan Topik
-Repositori ini digunakan untuk melacak progres penyusunan Proposal Tugas Akhir (tugas mata kuliah Penulisan Ilmiah Matematika) berbasis LaTeX mengenai studi komparatif matriks $2 \times 2$ antara algoritma klasterisasi ***K-Means*** dan ***Fuzzy C-Means*** (parameter pembobot $w = 2$ dengan defuzzifikasi keanggotaan maksimum) menggunakan metrik jarak ***Euclidean*** ($L_2$) dan ***Manhattan*** ($L_1$) dalam alur *Clustered Traveling Salesman Problem* (CTSP) pada *TSP Art*.
+Repositori ini digunakan untuk melacak progres penyusunan Proposal Tugas Akhir (tugas mata kuliah Penulisan Ilmiah Matematika) berbasis LaTeX mengenai studi komparatif matriks $2 \times 2$ antara algoritma klasterisasi ***K-Means*** dan ***Fuzzy C-Means*** (parameter pembobot $w = 2$ dengan *defuzzification* keanggotaan maksimum) menggunakan metrik jarak ***Euclidean*** ($\ell_2$) dan ***Manhattan*** ($\ell_1$) dalam alur *Clustered Traveling Salesman Problem* (CTSP) pada *TSP Art*.
 
-Pengujian dilakukan pada data uji standar *Mona Lisa* dan *Van Gogh* dari repositori University of Waterloo dengan tahapan pembentukan tur yang seragam (metode *Elbow*, *Nearest Neighbor*, *2-opt*, dan *Kruskal*), serta dievaluasi berdasarkan **panjang tur minimum** (berbasis jarak *Euclidean*) dan **efisiensi waktu komputasi**.
+Pengujian dilakukan pada data uji standar *Mona Lisa* (100.000 titik) dan *Van Gogh* (120.000 titik) dari repositori University of Waterloo dengan tahapan pembentukan tur yang seragam (metode *Elbow*, *Nearest Neighbor*, *2-opt*, dan *Kruskal*), serta dievaluasi berdasarkan **total panjang tur** (berbasis jarak *Euclidean*) dan **efisiensi waktu komputasi**.
 
 ---
 
@@ -27,15 +27,34 @@ Pengujian dilakukan pada data uji standar *Mona Lisa* dan *Van Gogh* dari reposi
 - [x] Bab 3 — Metodologi & Jadwal Penelitian (`Inti/bab 3.tex`)
 - [x] Abstrak & Kata Kunci (`Inti/abstrak.tex`)
 - [x] Daftar Simbol (`Inti/daftar simbol.tex`)
-- [ ] Kompilasi final & pengecekan hasil `Proposal TA.pdf`
+- [x] Review & revisi menyeluruh kesesuaian teori, notasi, referensi, dan metodologi
+- [x] Penyusunan dokumentasi pegangan penelitian & persiapan sidang (`docs/`)
+- [ ] Kompilasi final & pengecekan hasil `Proposal TA.pdf` *(siap dikompilasi)*
+
+---
+
+## Dokumentasi Pegangan (`docs/`)
+Folder `docs/` berisi ringkasan konsep, peta referensi, serta panduan eksperimen dan persiapan sidang proposal:
+
+- [`docs/README.md`](docs/README.md) — Ringkasan topik, indeks dokumen pegangan, dan pemetaan cepat rumusan masalah (RM 1 & RM 2).
+- [`docs/01-konsep-dan-matematika.md`](docs/01-konsep-dan-matematika.md) — Alur *TSP Art* & CTSP, matriks eksperimen $2 \times 2$ (`S1`–`S4`), persamaan inti ($\ell_2$/$\ell_1$, *K-Means*, *FCM*, *NN*, *2-opt*, *Kruskal*), dan tabel simbol.
+- [`docs/02-peta-referensi.md`](docs/02-peta-referensi.md) — Peta 11 referensi terverifikasi (Hierarki A/B/C), peran spesifik di Bab I–III, dan rambu-rambu akurasi klaim.
+- [`docs/03-panduan-eksperimen-dan-sidang.md`](docs/03-panduan-eksperimen-dan-sidang.md) — Spesifikasi data uji, parameter tetap, strategi komputasi, *checklist* evaluasi, jadwal 16 minggu, dan bank pertanyaan sidang.
 
 ---
 
 ## Struktur Repositori
 ```text
 .
+├── .gitignore             # Pengecualian file sementara LaTeX, referensi/, dan materi/
+├── README.md              # Ringkasan repositori dan panduan kompilasi
 ├── Proposal TA.tex        # File utama dokumen LaTeX
 ├── Proposal TA.pdf        # Hasil kompilasi terbaru
+├── docs/                  # Dokumentasi pegangan konsep, referensi, eksperimen, & sidang
+│   ├── README.md
+│   ├── 01-konsep-dan-matematika.md
+│   ├── 02-peta-referensi.md
+│   └── 03-panduan-eksperimen-dan-sidang.md
 ├── Inti/
 │   ├── abstrak.tex        # Abstrak dan kata kunci
 │   ├── bab 1.tex          # Bab 1: Pendahuluan
