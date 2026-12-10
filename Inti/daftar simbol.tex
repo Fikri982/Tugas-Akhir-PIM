@@ -1,20 +1,23 @@
 \renewcommand{\arraystretch}{1.35}%
-\noindent\begin{tabular}{c L{12.5cm}}
+\begin{longtable}[l]{c L{12.5cm}}
         $\R$                  & : Himpunan bilangan real \\
         $\R^2$                & : Ruang koordinat dua dimensi \\
         $G=(\mathcal{V},\mathcal{E})$ & : Graf lengkap berbobot dengan himpunan simpul $\mathcal{V}$ dan himpunan sisi $\mathcal{E}$ \\
-        $n$                   & : Jumlah titik atau simpul pada instans \textit{TSP Art} \\
+        $n$                   & : Jumlah titik atau simpul pada data uji \textit{TSP Art} \\
         $x_i$                 & : Vektor koordinat dua dimensi titik ke-$i$, yaitu $(x_{i1}, x_{i2}) \in \R^2$ \\
-        $d_{ij}$              & : Bobot jarak pada sisi $(i, j) \in \mathcal{E}$ \\
+        $d_{ij}$              & : Bobot jarak \textit{Euclidean} pada sisi $(i, j) \in \mathcal{E}$, yaitu $d_E(x_i, x_j)$ \\
         $T$                   & : Siklus Hamilton atau tur tertutup yang mengunjungi seluruh simpul \\
+        $\pi_r$               & : Simpul pada urutan ke-$r$ dalam tur tertutup $T$ \\
         $L(T)$                & : Total panjang tur tertutup $T$ berbasis jarak \textit{Euclidean} \\
+        $\ell_1$              & : Norma Minkowski orde satu (jarak \textit{Manhattan}) pada $\R^2$ \\
+        $\ell_2$              & : Norma Minkowski orde dua (jarak \textit{Euclidean}) pada $\R^2$ \\
+        $d_E(p, q)$           & : Jarak \textit{Euclidean} ($\ell_2$) antara dua titik $p, q \in \R^2$ \\
+        $d_M(p, q)$           & : Jarak \textit{Manhattan} ($\ell_1$) antara dua titik $p, q \in \R^2$ \\
+        $d(p, q)$             & : Fungsi metrik jarak yang digunakan ($d_E$ atau $d_M$) untuk $p, q \in \R^2$ \\
         $K$                   & : Jumlah klaster \\
-        $C_j$                 & : Himpunan titik anggota klaster ke-$j$ \\
+        $C_j$                 & : Himpunan indeks simpul anggota klaster ke-$j$, dengan $C_j \subseteq \mathcal{V}$ \\
         $\lvert C_j \rvert$   & : Banyaknya titik dalam klaster ke-$j$ \\
         $v_j$                 & : Vektor pusat klaster (\textit{centroid}) ke-$j$, yaitu $(v_{j1}, v_{j2}) \in \R^2$ \\
-        $d_E(x_i, v_j)$       & : Jarak \textit{Euclidean} ($L_2$) antara titik $x_i$ dan pusat klaster $v_j$ \\
-        $d_M(x_i, v_j)$       & : Jarak \textit{Manhattan} ($L_1$) antara titik $x_i$ dan pusat klaster $v_j$ \\
-        $d(x_i, v_j)$         & : Fungsi metrik jarak yang digunakan ($d_E$ atau $d_M$) \\
         $c(x_i)$              & : Indeks klaster tegas bagi titik $x_i$ \\
         $\mathrm{SSE}(K)$     & : Nilai \textit{Sum of Squared Errors} untuk $K$ klaster pada metode \textit{Elbow} \\
         $J_{\mathrm{KM}}$     & : Fungsi objektif algoritma \textit{K-Means} \\
@@ -22,5 +25,8 @@
         $U$                   & : Matriks partisi \textit{fuzzy} berukuran $n \times K$ dengan entri $u_{ij} \in [0, 1]$ \\
         $u_{ij}$              & : Derajat keanggotaan titik $x_i$ terhadap klaster ke-$j$ \\
         $w$                   & : Parameter pembobot (\textit{fuzzifier}) pada \textit{Fuzzy C-Means} ($w = 2$) \\
-        $\varepsilon$         & : Ambang toleransi konvergensi iterasi \textit{Fuzzy C-Means} \\
-\end{tabular}\par
+        $t$                   & : Indeks iterasi pada algoritma klasterisasi \\
+        $t_{\max}$            & : Batas iterasi maksimum pada algoritma klasterisasi \\
+        $\varepsilon$         & : Ambang toleransi konvergensi perubahan matriks partisi pada \textit{Fuzzy C-Means} \\
+        $\mathcal{O}(\cdot)$  & : Notasi kompleksitas waktu komputasi asimtotik \\
+\end{longtable}

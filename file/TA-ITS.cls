@@ -50,7 +50,7 @@
 \RequirePackage{float}
 \RequirePackage{setspace}
 \RequirePackage{afterpage}
-\RequirePackage{xcolor}
+\RequirePackage[table]{xcolor}
 \RequirePackage{caption}
 \RequirePackage{tikz}
 \RequirePackage{etoolbox}
@@ -272,6 +272,7 @@
 
 \newcommand\BagianAwal{%
     \frontmatter
+    \hypersetup{pageanchor=false}%
     % \pagestyle{fancy}
     % \fancyhf{}
     % \fancyfoot[R]{\thepage}
@@ -440,6 +441,7 @@
 
 \newcommand\LembarPengesahan{%
 \cleardoublepage
+\hypersetup{pageanchor=true}%
 \setcounter{page}{1}
     \pagestyle{fancy}
     \fancyhf{}
@@ -502,6 +504,7 @@ Diajukan untuk memenuhi salah satu syarat\\memperoleh gelar Sarjana Matematika p
 %% Lembar Pengesahan Proposal
 \newcommand\LembarPengesahanProposal{%
 \cleardoublepage
+\hypersetup{pageanchor=true}%
 \setcounter{page}{1}
     \pagestyle{fancy}
     \fancyhf{}
@@ -611,6 +614,7 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
 
 \newcommand\LembarAbstrak[1]{
 \cleardoublepage
+\hypersetup{pageanchor=true}%
 \setcounter{page}{2}
     \pagestyle{fancy}
     \fancyhf{}
@@ -717,6 +721,7 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
 }
 \newcommand{\DaftarIsi}{%---------------------
     \cleardoublepage
+    \hypersetup{pageanchor=true}%
     \pagestyle{fancy}
     %\renewcommand\harvardand{dan}
     \addcontentsline{toc}{chapter}{DAFTAR ISI}
@@ -772,14 +777,15 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
 %     \bibliography{file/daftarPustaka}
 %     }
 \addbibresource{file/daftarPustaka.bib}
-    \newcommand{\DaftarPustaka}{%
+\newcommand{\DaftarPustaka}{%
     \cleardoublepage
-    \printbibliography[title={DAFTAR PUSTAKA}]
+    \printbibliography[heading=bibintoc,title={DAFTAR PUSTAKA}]
 }
 
 %%%%---------------------------------
 \newcommand\BagianInti{%--------------------
     \cleardoublepage
+    \hypersetup{pageanchor=true}%
     \mainmatter
     \pagestyle{fancy}
     \fancyfoot[R]{\thepage}

@@ -15,7 +15,7 @@
 ## Ringkasan Topik
 Repositori ini digunakan untuk melacak progres penyusunan Proposal Tugas Akhir (tugas mata kuliah Penulisan Ilmiah Matematika) berbasis LaTeX mengenai studi komparatif matriks $2 \times 2$ antara algoritma klasterisasi ***K-Means*** dan ***Fuzzy C-Means*** (parameter pembobot $w = 2$ dengan defuzzifikasi keanggotaan maksimum) menggunakan metrik jarak ***Euclidean*** ($L_2$) dan ***Manhattan*** ($L_1$) dalam alur *Clustered Traveling Salesman Problem* (CTSP) pada *TSP Art*.
 
-Pengujian dilakukan pada instans standar *Mona Lisa* dan *Van Gogh* dari repositori University of Waterloo dengan tahapan pembentukan tur yang seragam (metode *Elbow*, *Nearest Neighbor*, *2-opt*, dan *Kruskal*), serta dievaluasi berdasarkan **panjang tur minimum** (berbasis jarak *Euclidean*) dan **efisiensi waktu komputasi**.
+Pengujian dilakukan pada data uji standar *Mona Lisa* dan *Van Gogh* dari repositori University of Waterloo dengan tahapan pembentukan tur yang seragam (metode *Elbow*, *Nearest Neighbor*, *2-opt*, dan *Kruskal*), serta dievaluasi berdasarkan **panjang tur minimum** (berbasis jarak *Euclidean*) dan **efisiensi waktu komputasi**.
 
 ---
 
