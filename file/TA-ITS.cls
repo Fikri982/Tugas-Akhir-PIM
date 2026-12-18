@@ -644,13 +644,17 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
 
 \newcommand\LembarAbstract{
 \cleardoublepage
+    \pagestyle{fancy}
+    \fancyhf{}
+    \fancyfoot[R]{\thepage}
+    \setstretch{1}
 \begin{center}
         {\fontsize{14}{2}\selectfont{\textbf{ABSTRACT}}}\vspace{1.5cm}\\
         \@juduleng
     \end{center}\vspace{1cm}
   \begin{tabular}{lcl}
         Student Name / NRP &:& \@namaa~/ \@NRP\vspace{0.15cm}\\
-        Departement &:& \@dept~\@singfakeng~- ITS\vspace{0.15cm}\\
+        Department &:& \@dept~\@singfakeng~- ITS\vspace{0.15cm}\\
         \ifthenelse{\equal{\@pbbtiga}{}\OR\equal{\@pbbtiga}{ }}
           {\ifthenelse{\equal{\@pbbdua}{}\OR\equal{\@pbbdua}{ }}
               {Supervisor &:& \@pbbsatu\\}
@@ -663,7 +667,8 @@ Bilamana di kemudian hari ditemukan ketidaksesuaian dengan pernyataan ini, maka 
   
   \input{Inti/abstrakeng}
   \setstretch{1}
-  \par}{\normalfont\normalsize
+  \par
+  \normalfont\normalsize
 }
 
 

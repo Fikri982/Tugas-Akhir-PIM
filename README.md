@@ -25,7 +25,7 @@ Pengujian dilakukan pada data uji standar *Mona Lisa* (100.000 titik) dan *Van G
 - [x] Bab 1 — Pendahuluan (`Inti/bab 1.tex`)
 - [x] Bab 2 — Tinjauan Pustaka (`Inti/bab 2.tex`)
 - [x] Bab 3 — Metodologi & Jadwal Penelitian (`Inti/bab 3.tex`)
-- [x] Abstrak & Kata Kunci (`Inti/abstrak.tex`)
+- [x] Abstrak & Kata Kunci (`Inti/abstrak.tex`, `Inti/abstrakeng.tex`)
 - [x] Daftar Simbol (`Inti/daftar simbol.tex`)
 - [x] Review & revisi menyeluruh kesesuaian teori, notasi, referensi, dan metodologi
 - [x] Penyusunan dokumentasi pegangan penelitian & persiapan sidang (`docs/`)
@@ -56,7 +56,8 @@ Folder `docs/` berisi ringkasan konsep, peta referensi, serta panduan eksperimen
 │   ├── 02-peta-referensi.md
 │   └── 03-panduan-eksperimen-dan-sidang.md
 ├── Inti/
-│   ├── abstrak.tex        # Abstrak dan kata kunci
+│   ├── abstrak.tex        # Abstrak dan kata kunci (Bahasa Indonesia)
+│   ├── abstrakeng.tex     # Abstract dan keywords (Bahasa Inggris)
 │   ├── bab 1.tex          # Bab 1: Pendahuluan
 │   ├── bab 2.tex          # Bab 2: Tinjauan Pustaka
 │   ├── bab 3.tex          # Bab 3: Metodologi & Jadwal Penelitian
